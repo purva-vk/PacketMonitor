@@ -1,0 +1,8 @@
+# Ignore the Firebase secret key
+networkmonitor-28935-firebase-adminsdk-fbsvc-fa2f4ccbe5.json
+
+# Ignore Python cache
+__pycache__/
+
+# (Optional) Ignore all JSON files if you don't need any in the repo
+*.json
